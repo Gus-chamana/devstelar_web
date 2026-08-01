@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="Devstelar">
+  <g fill="none" stroke="#5B4FE9" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <!-- casco -->
+    <circle cx="100" cy="98" r="60"/>
+    <!-- orejeras -->
+    <path d="M34 80 C22 90 22 110 34 120"/>
+    <path d="M166 80 C178 90 178 110 166 120"/>
+    <!-- cuello / base -->
+    <path d="M40 152 C62 192 138 192 160 152"/>
+    <!-- brillo interior -->
+    <path d="M55 124 C50 82 74 56 110 48" stroke-width="10"/>
+  </g>
+  <g fill="none" stroke="#5B4FE9" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M86 82 L70 100 L86 118"/>
+    <path d="M107 76 L93 124"/>
+    <path d="M114 82 L130 100 L114 118"/>
+  </g>
+</svg>
